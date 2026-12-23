@@ -2,7 +2,7 @@
   <img src="macEvniaApp/icons/macEvnia.png" width="128" height="128" alt="macEvnia icon">
 </p>
 
-# macEvnia
+# macEvnia: Philips Evnia Ambiglow app for Mac
 
 macEvnia is a native macOS menu bar app for Philips Evnia Ambiglow monitors that expose their backlight as a USB HID LampArray device.
 
